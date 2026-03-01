@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - BOTOBEBE Brititia Eliannie</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:#333;
+}
+
+/* ===== CONTAINER ===== */
+.container{
+    max-width:1100px;
+    margin:40px auto;
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+/* ===== HEADER ===== */
+header{
+    background:linear-gradient(135deg,#6c5ce7,#a29bfe);
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+header img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid white;
+    margin-bottom:20px;
+}
+
+header h1{
+    font-size:32px;
+    letter-spacing:1px;
+}
+
+header h3{
+    font-weight:400;
+    margin-top:10px;
+}
+
+/* ===== SECTION ===== */
+section{
+    padding:40px;
+}
+
+section h2{
+    color:#6c5ce7;
+    margin-bottom:20px;
+    border-left:5px solid #6c5ce7;
+    padding-left:10px;
+}
+
+/* ===== GRID ===== */
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.card{
+    background:#f8f9ff;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* ===== LIST STYLE ===== */
+ul{
+    list-style:none;
+}
+
+ul li{
+    margin-bottom:10px;
+}
+
+/* ===== CONTACT ===== */
+.contact p{
+    margin:8px 0;
+}
+
+/* ===== FOOTER ===== */
+footer{
+    text-align:center;
+    padding:20px;
+    background:#2d3436;
+    color:white;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:768px){
+    .grid{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <img src="fb.jpg" alt="Photo de profil">
+    <h1>Bonjour ! Je suis BOTOBEBE Brititia Eliannie</h1>
+    
+</header>
+
+<section>
+    <h2>Profil</h2>
+    <p>
+        Étudiant de 18 ans à l'École de Management et d'Innovation Technologique (EMIT),
+        passionné d'informatique et des technologies web.
+        Développeur Fullstack junior, je conçois des solutions numériques modernes,
+        performantes et intuitives.
+    </p>
+</section>
+
+<section class="grid">
+    <div class="card">
+        <h2>Contact</h2>
+        <div class="contact">
+            <p>📍 Fianarantsoa, Madagascar</p>
+            <p>📞 033 74 994 05 / 038 91 712 63</p>
+            <p>📧 botobebeelian@gmail.com</p>
+            <p>📧 botobebeeliannie@gmail.com</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Compétences</h2>
+        <ul>
+            <li><strong>Frontend :</strong> HTML5, CSS3, React.js</li>
+            <li><strong>Outils :</strong> Git, SQL, NoSQL</li>
+        </ul>
+    </div>
+</section>
+
+<section class="grid">
+    <div class="card">
+        <h2>Langues</h2>
+        <ul>
+            <li>🇫🇷 Français : Courant</li>
+            <li>🇬🇧 Anglais : Intermédiaire</li>
+            <li>🇲🇬 Malgache : Langue maternelle</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Qualités</h2>
+        <ul>
+            <li>Dynamique</li>
+            <li>Sérieuse</li>
+            <li>Aime le travail en équipe</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2>Expériences</h2>
+    <div class="card">
+        <h3>Développeur Front-end | TechCorp</h3>
+        <p><em>Janvier 2025 – Présent</em></p>
+        <p>Conception et développement d'interfaces modernes avec React.js.</p>
+        <p>Optimisation de l'expérience utilisateur (UX) et intégration de maquettes.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Formation</h2>
+    <div class="card">
+        
+        <br>2025-2026:
+Première année de l'École de Management et d'Innovation Technologique (EMIT)  <br>
+        <p>2025 : obtention du Baccalauréat Série S</p>
+        <p>2022:Obtention du brevet d'etude du premier cycle (BEPC)</p>
+        <p>2018 : CEPE</p>
+    </div>
+</section>
+
+<section>
+    <h2>Loisirs</h2>
+    <ul>
+        <li>⚽ Football</li>
+        <li>📚 Lecture</li>
+        <li>✈ Voyage</li>
+    </ul>
+</section>
+
+<footer>
+    © 2026 BOTOBEBE Brititia Eliannie | Portfolio Professionnel
+</footer>
+
+</div>
+
+</body>
+  </html>
